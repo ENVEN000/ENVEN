@@ -59,3 +59,15 @@ p{margin-bottom:1.1em}.container{width:min(1160px,100% - 40px);margin-inline:aut
 .wa-float{position:fixed;right:18px;bottom:18px;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.25);z-index:60}.wa-float svg{width:28px;height:28px;fill:#fff}
 @media(max-width:1060px){.main-nav,.header-cta{display:none}.menu-toggle{display:flex}.hero .container,.content .container,.contact{grid-template-columns:minmax(0,1fr)}.side{position:static}.grid4{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.step{border-right:0;border-bottom:1px solid var(--line)}.commit{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.companies,.grid4,.form-row,.footer-grid{grid-template-columns:minmax(0,1fr)}.topbar .container>span:last-child{display:none}.section{padding:56px 0}.hero{padding:44px 0}.profile dl div{grid-template-columns:1fr;gap:2px}.prose table{display:block;overflow-x:auto}}
+
+/* ===== Accesibilidad y contraste (v5) ===== */
+:root{color-scheme:light;--muted:#586579;--blue:#175cc8}
+.company.e li::before{color:#b85a00}
+h1,h2,h3,h4{text-wrap:balance}
+p,li{text-wrap:pretty}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.topbar :focus-visible,.capstrip :focus-visible,.profile :focus-visible,.cta :focus-visible,.site-footer :focus-visible{outline-color:#fff}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+}
