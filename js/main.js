@@ -2,6 +2,16 @@
   var t = document.getElementById("menu-toggle"), m = document.getElementById("nav-mobile");
   if (t && m) t.addEventListener("click", function () { var o = m.classList.toggle("open"); t.setAttribute("aria-expanded", o ? "true" : "false"); });
   var y = document.getElementById("year"); if (y) y.textContent = new Date().getFullYear();
+  var up = document.createElement("button");
+  up.type = "button"; up.className = "to-top"; up.setAttribute("aria-label", "Volver al inicio de la página");
+  up.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>';
+  document.body.appendChild(up);
+  function toggleUp() { up.classList.toggle("show", (window.pageYOffset || document.documentElement.scrollTop) > 400); }
+  window.addEventListener("scroll", toggleUp, { passive: true }); toggleUp();
+  up.addEventListener("click", function () {
+    var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: calm ? "auto" : "smooth" });
+  });
   var FORM_ENDPOINT = "https://formspree.io/f/xoeepaqd", FALLBACK_EMAIL = "info@enven.org";
   var form = document.getElementById("quote-form"), note = document.getElementById("form-note");
   if (!form || !note) return;
