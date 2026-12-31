@@ -1,0 +1,39 @@
+# ENVEN, Grupo Integral Tecnológico
+
+> Contratista de centros de datos, cableado estructurado, electricidad industrial y telecomunicaciones para banca, energía e industria en Venezuela. Un solo responsable para todo el proyecto.
+
+Sitio corporativo en español del grupo. Las divisiones tienen sitios propios: https://io.enven.org/ (centros de datos y cableado), https://electricista.enven.org/ (electricidad industrial) y https://vertiv.enven.org/ (UPS Liebert y Vertiv).
+
+## El grupo
+
+- [Un grupo de empresas, una sola responsabilidad técnica](https://enven.org/grupo/): Conozca a ENVEN, grupo de empresas de infraestructura tecnológica y eléctrica en Venezuela: estructura, principios y empresas que lo integran.
+
+## Divisiones
+
+- [Divisiones del grupo ENVEN](https://enven.org/divisiones/): ENVEN IO (datacenter y cableado estructurado) y ENVEN Electricista (electricidad residencial e industrial): las divisiones del grupo ENVEN en Venezuela.
+
+## Soluciones corporativas
+
+- [Soluciones corporativas por sector](https://enven.org/soluciones-corporativas/): Soluciones de infraestructura tecnológica y eléctrica para banca, energía y petróleo, industria y telecomunicaciones en Venezuela.
+- [Infraestructura para el sector energía y petróleo](https://enven.org/soluciones-corporativas/energia-y-petroleo/): Infraestructura eléctrica, de telecomunicaciones y de datos para el sector energético y petrolero: salas de control, campamentos y oficinas.
+- [Infraestructura para industria y manufactura](https://enven.org/soluciones-corporativas/industria-y-manufactura/): Instalaciones eléctricas, redes de datos y telecomunicaciones para plantas, galpones y centros de distribución, con ejecución por fases.
+- [Infraestructura para operadores y telecomunicaciones](https://enven.org/soluciones-corporativas/telecomunicaciones/): Infraestructura de telecomunicaciones y cuartos técnicos para operadores, ISP y empresas: fibra óptica, cableado, energía de respaldo y climatización de sitios.
+- [Infraestructura tecnológica para banca y seguros](https://enven.org/soluciones-corporativas/banca-y-seguros/): Infraestructura tecnológica y eléctrica para bancos y aseguradoras: centros de cómputo, agencias, cableado certificado y respaldo de energía.
+
+## Cómo trabajamos
+
+- [Cómo trabajamos como contratista](https://enven.org/como-trabajamos/): Metodología de ENVEN como contratista de infraestructura: ingeniería, procura y construcción (IPC), seguridad HSE, control de calidad, cronograma y documentación.
+
+## Proveedores
+
+- [Proveedores y licitaciones](https://enven.org/proveedores/): Información para áreas de compras: cotizaciones, licitaciones y registro de proveedores de ENVEN, contratista de infraestructura tecnológica y eléctrica.
+
+## Contacto (formulario)
+
+- [Contacto corporativo](https://enven.org/contacto/): Solicite una propuesta de infraestructura tecnológica y eléctrica para su empresa: correo corporativo, WhatsApp y formulario para áreas de compras y proyectos.
+
+## Contacto
+
+- Correo: info@enven.org
+- WhatsApp: +58 424 178 5958
+- Ubicación: Caracas, Venezuela
